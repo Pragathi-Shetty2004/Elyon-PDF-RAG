@@ -1,0 +1,36 @@
+# Python-generated files
+
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+
+.venv/
+
+# Environment variables
+
+.env
+
+# Uploaded PDFs
+
+uploaded_pdfs/
+
+# FAISS vector database
+
+vectorstore/
+
+# Document registry
+
+document_registry.json
+
+# Streamlit
+
+.streamlit/
+
+# IDE
+
+.vscode/
